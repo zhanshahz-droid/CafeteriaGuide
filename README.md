@@ -15,6 +15,15 @@ To run this project on your machine, follow these steps:
    ```
 *(Note: To test data persistence, fully stop the app via the IDE or terminal rather than using hot reload, and run it again. Your data will survive the restart.)*
 
+## Demo videos (unlisted — total ~15 min)
+| Member | Demonstrates | Link |
+|---|---|---|
+| Wan Ammar Faeid Bin Wan Mohd Fadzil | Introduction, dummy data, About screen, and data model  | https://www.youtube.com/shorts/jyzY95GTW8o |
+| Shaik Abdul Hazim Bin Shaik Hussain | Filtering, search, and statistics card  | https://youtu.be/NWaEolIKyPQ |
+| Nur Adzhan Hanis Bin Mohd Shahzihan | Add/edit form, validation, and detail screen  | https://youtu.be/oJDl8VjphmA?is=Lnhl3rOTmJzydiY6 |
+| Rafiq Hamsyari Bin Mohd Azhar | Swipe to delete, Undo, and empty state  | https://youtu.be/tj8gOtGVuQc |
+
+
 ## ✅ Feature Checklist
 ### Core Specification
 - [x] **Add / Edit / Delete:** Users can add new dishes, edit their details, and delete them.
@@ -32,9 +41,7 @@ To run this project on your machine, follow these steps:
 ## 👥 Contribution Table
 | Name | Matric ID | Role / Contribution |
 | :--- | :--- | :--- |
-| Your Name | 123456 | Core logic, State Management, UI/UX (Extensions E4, E7) |
-| Partner 1 | 123457 | Storage Implementation, Filtering, Stats Card (Extension E3) |
-| Partner 2 | 123458 | Form Validation, Detail Screen, Models |
-| Partner 3 | 123459 | Documentation, About Screen (Extension E10), Testing |
-
-*(Update the table above with your team's actual names and IDs)*
+| Wan Ammar Faeid Bin Wan Mohd Fadzil | 2317263 | Core logic, State Management, UI/UX (Extensions E4, E7) |
+| Shaik Abdul Hazim Bin Shaik Hussain | 2318455 | Storage Implementation, Filtering, Stats Card (Extension E3) |
+| Nur Adzhan Hanis Bin Mohd Shahzihan | 2210403 | Form Validation, Detail Screen, Models |
+| Rafiq Hamsyari Bin Mohd Azhar | 2312887 | Documentation, About Screen (Extension E10), Testing |
