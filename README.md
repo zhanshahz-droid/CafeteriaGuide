@@ -13,7 +13,7 @@ To run this project on your machine, follow these steps:
    ```bash
    flutter run
    ```
-*(Note: To test data persistence, fully stop the app via the IDE or terminal rather than using hot reload, and run it again. Your data will survive the restart.)*
+
 
 ## Demo videos (unlisted — total ~15 min)
 | Member | Demonstrates | Link |
@@ -45,3 +45,4 @@ To run this project on your machine, follow these steps:
 | Shaik Abdul Hazim Bin Shaik Hussain | 2318455 | Storage Implementation, Filtering, Stats Card (Extension E3) |
 | Nur Adzhan Hanis Bin Mohd Shahzihan | 2210403 | Form Validation, Detail Screen, Models |
 | Rafiq Hamsyari Bin Mohd Azhar | 2312887 | Documentation, About Screen (Extension E10), Testing |
+
