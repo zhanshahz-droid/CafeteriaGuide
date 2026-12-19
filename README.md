@@ -32,9 +32,9 @@ To run this project on your machine, follow these steps:
 ## 👥 Contribution Table
 | Name | Matric ID | Role / Contribution |
 | :--- | :--- | :--- |
-| Your Name | 123456 | Core logic, State Management, UI/UX (Extensions E4, E7) |
-| Partner 1 | 123457 | Storage Implementation, Filtering, Stats Card (Extension E3) |
-| Partner 2 | 123458 | Form Validation, Detail Screen, Models |
-| Partner 3 | 123459 | Documentation, About Screen (Extension E10), Testing |
+| Wan Ammar Faeid Bin Wan Mohd Fadzil | 2317263 | Core logic, State Management, UI/UX (Extensions E4, E7) |
+| Shaik Abdul Hazim Bin Shaik Hussain | 2318455 | Storage Implementation, Filtering, Stats Card (Extension E3) |
+| Nur Adzhan Hanis Bin Mohd Shahzihan | 2210403 | Form Validation, Detail Screen, Models |
+| Rafiq Hamsyari Bin Mohd Azhar | 2312887 | Documentation, About Screen (Extension E10), Testing |
 
 *(Update the table above with your team's actual names and IDs)*
